@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Macondo&family=Playwrite+NL+Guides&family=Shadows+Into+Light&family=Teko:wght@300..700&family=Whisper&family=Yellowtail&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div
+      class="container justify-content-center align-items-center d-flex bg-light"
+    >
+      <div class="bg-white w-50 my-5 justify-content-center">
+        <h1 class="text-center p-3 title">Password Generator</h1>
+
+        <form action="" class="ms-3 mt-3 sub_form">
+          <input
+            type="number"
+            class="form-control my-3 form_length"
+            id=""
+            placeholder="enter password length"
+          />
+
+          <div class="form-check">
+            <input
+              class="form-check-input letters"
+              type="checkbox"
+              name="password"
+              value="letters"
+              id="flexRadioDefault1"
+            />
+            <label class="form-check-label" for="flexRadioDefault1">
+              includes uppercase letters
+            </label>
+          </div>
+          <div class="form-check">
+            <input
+              class="form-check-input numbers"
+              type="checkbox"
+              name="password"
+              value="numbers"
+              id="flexRadioDefault2"
+            />
+            <label class="form-check-label" for="flexRadioDefault2">
+              includes numbers
+            </label>
+          </div>
+          <div class="form-check">
+            <input
+              class="form-check-input symbols"
+              type="checkbox"
+              name="password"
+              value="symbols"
+              id="flexRadioDefault3"
+            />
+            <label class="form-check-label" for="flexRadioDefault3">
+              includes symbols
+            </label>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary mx-auto d-block my-5 form_btn"
+          >
+            Generate Password
+          </button>
+        </form>
+        <div class="result"></div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"></script>
+  </body>
+</html>
